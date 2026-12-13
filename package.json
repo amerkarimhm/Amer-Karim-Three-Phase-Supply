@@ -1,0 +1,8 @@
+{
+"name": "amer-karim-three-phase-supply",
+"private": true,
+"scripts": {
+"test": "node --test"
+},
+"license": "MIT"
+}
